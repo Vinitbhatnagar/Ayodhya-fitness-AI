@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ayodhya Fitness AI</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+
+            background: #0f0f0f;
+
+            color: white;
+
+            font-family: Arial, sans-serif;
+
+            height: 100vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+        }
+
+        .card {
+
+            width: 380px;
+
+            background: #1c1c1c;
+
+            border-radius: 25px;
+
+            padding: 40px;
+
+            text-align: center;
+
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+
+        }
+
+        h1 {
+
+            font-size: 34px;
+
+            margin-bottom: 10px;
+
+        }
+
+        .subtitle {
+
+            color: #aaa;
+
+            margin-bottom: 30px;
+
+            font-size: 15px;
+
+        }
+
+        .qr-box {
+
+            background: white;
+
+            padding: 18px;
+
+            border-radius: 20px;
+
+            display: inline-block;
+
+            margin-bottom: 20px;
+
+        }
+
+        img {
+
+            width: 260px;
+
+            height: 260px;
+
+        }
+
+        .connected {
+
+            color: #00ff99;
+
+            font-size: 24px;
+
+            font-weight: bold;
+
+        }
+
+        .waiting {
+
+            color: #ffcc00;
+
+            font-size: 22px;
+
+            font-weight: bold;
+
+            margin-top: 20px;
+
+        }
+
+        .small {
+
+            margin-top: 10px;
+
+            color: #999;
+
+            font-size: 14px;
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>🏋️ Ayodhya Fitness AI</h1>
+
+        <div class="subtitle">
+
+            WhatsApp AI Fitness Assistant
+
+        </div>
+
+        <% if (qr && qr !==null) { %>
+
+            <div class="qr-box">
+
+                <img src="<%= qr %>" alt="QR Code">
+
+            </div>
+
+            <div class="small">
+
+                Scan QR using WhatsApp
+
+            </div>
+
+            <% } else { %>
+
+                <div class="connected">
+
+                    ✅ WhatsApp Connected
+
+                </div>
+
+                <div class="small">
+
+                    Your bot is currently online
+
+                </div>
+
+                <% } %>
+
+    </div>
+
+</body>
+
+</html>
